@@ -52,3 +52,12 @@ Impresoras:
 4. Probar a imprimir desde otro equipo para saber si el fallo es de la impresora o del ordenador.
 
 Si tras estas comprobaciones el problema persiste, crear ticket con lo que se ha probado y escalar a Nivel 2. Los daños físicos evidentes (pantalla rota, golpe, ruido anormal, humo o calor excesivo) no se tratan con estas comprobaciones: se escalan directamente.
+
+## CUENTA BLOQUEADA POR INTENTOS FALLIDOS
+Caso distinto del reseteo voluntario (ver RESETEO DE CONTRASEÑAS): el usuario no ha olvidado la contraseña, su cuenta se ha bloqueado por intentos fallidos de acceso. El agente de Nivel 1 no puede desbloquear cuentas (no tiene acceso al directorio activo): su función es dejar el caso listo para el técnico.
+Pasos:
+1. Pedir al usuario los datos para verificar su identidad: nombre y apellidos, los 4 últimos dígitos del DNI (nunca el DNI completo; el ticket no debe guardarlo entero), nombre de usuario y correo corporativo.
+2. Preguntar desde cuándo está bloqueada la cuenta.
+3. Con todos los datos recogidos, crear ticket y escalar a Nivel 2 con este resumen: "Cuenta bloqueada por intentos fallidos, identidad aportada, pendiente de desbloqueo", seguido de todos los datos recogidos.
+4. Aconsejar al usuario, para que no se repita: si tiene la contraseña antigua guardada en el móvil, en el correo del móvil o en unidades de red conectadas, que la actualice allí. Es la causa más habitual de bloqueos repetidos.
+5. Si el usuario dice que él no ha hecho esos intentos, tratarlo como posible incidencia de seguridad y escalar a Nivel 2 indicándolo expresamente en el resumen.
