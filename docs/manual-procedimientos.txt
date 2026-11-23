@@ -30,7 +30,7 @@ Si la VPN no conecta:
 3. IT no puede generar certificados manualmente por política de seguridad.
 
 ## COMPROBACIONES BÁSICAS
-Pruebas de sentido común que el agente de Nivel 1 puede pedir al usuario antes de escalar. No requieren permisos ni cambios de configuración. Síntomas que cubre: sin internet, sin conexión wifi, el ordenador o portátil no enciende ni arranca, se apaga solo, va lento, pantalla o monitor sin imagen, ratón o teclado que no responde, auricular sin sonido, webcam o disco externo que no se reconoce, la impresora no imprime, imprime en blanco o se atasca el papel.
+Pruebas de sentido común que el agente de Nivel 1 puede pedir al usuario antes de escalar. No requieren permisos ni cambios de configuración. Síntomas que cubre: sin internet, sin conexión wifi, el ordenador o portátil no enciende ni arranca, se apaga solo, va lento, pantalla o monitor sin imagen, ratón o teclado que no responde, auricular sin sonido, webcam o disco externo que no se reconoce, la impresora imprime en blanco o no conecta. Si la impresora no imprime, el trabajo se queda en la cola o se atasca el papel, no se usan estas comprobaciones: se aplica IMPRESORA NO IMPRIME.
 
 Red e internet (wifi o cable):
 1. Comprobar que el cable de red está bien conectado en los dos extremos, o que el wifi está activado en el equipo.
@@ -45,7 +45,7 @@ Ordenador, portátil y periféricos (monitor, pantalla, ratón, teclado, auricul
 3. Desconectar el periférico y conectarlo en otro puerto USB o en otro equipo para saber si falla el periférico o el equipo.
 4. Revisar los cables y adaptadores del periférico.
 
-Impresoras:
+Impresoras (solo para impresora que imprime en blanco o no conecta; si no imprime, ver IMPRESORA NO IMPRIME):
 1. Comprobar que la impresora está encendida, con papel y tóner o tinta, y sin mensajes de error en su panel.
 2. Revisar el cable de red o la conexión wifi de la impresora.
 3. Apagar la impresora, esperar 30 segundos y volver a encenderla.
@@ -61,3 +61,25 @@ Pasos:
 3. Con todos los datos recogidos, crear ticket y escalar a Nivel 2 con este resumen: "Cuenta bloqueada por intentos fallidos, identidad aportada, pendiente de desbloqueo", seguido de todos los datos recogidos.
 4. Aconsejar al usuario, para que no se repita: si tiene la contraseña antigua guardada en el móvil, en el correo del móvil o en unidades de red conectadas, que la actualice allí. Es la causa más habitual de bloqueos repetidos.
 5. Si el usuario dice que él no ha hecho esos intentos, tratarlo como posible incidencia de seguridad y escalar a Nivel 2 indicándolo expresamente en el resumen.
+
+## IMPRESORA NO IMPRIME
+Cubre: la impresora no imprime, el documento se queda en la cola y no sale, la impresora no responde, la impresora no va, no imprime nadie del departamento o de la oficina, la impresora no funciona, atasco de papel, tóner vacío o mensaje de error de la impresora. No cubre instalar una impresora nueva, cambiar la impresora predeterminada, imprimir a doble cara o en color, ni el escáner: eso no es este procedimiento. Una impresora que imprime en blanco o no conecta se trata en COMPROBACIONES BÁSICAS.
+
+Triaje (siempre primero; no se da ningún paso de los siguientes hasta tener las respuestas):
+- Preguntar si el fallo le pasa solo al usuario o también a más compañeros.
+- Preguntar qué impresora es (nombre o ubicación) y si sale algún mensaje de error.
+- Lo que el usuario ya haya contestado en su mensaje no se vuelve a preguntar.
+
+Si el fallo afecta al usuario y a al menos otra persona, o a todo un departamento:
+- Es urgente. Escalar directamente a Nivel 2 con prioridad urgente, sin dar ningún paso al usuario.
+
+Si el fallo afecta solo al usuario, pedirle estos pasos por orden:
+1. Comprobar que ha elegido la impresora correcta al imprimir.
+2. Mirar si la pantalla de la impresora muestra un error (papel, atasco, tóner). Si muestra un atasco de papel o el tóner vacío, parar aquí y aplicar la regla de atasco físico o tóner vacío (más abajo); no seguir con los pasos 3 y 4.
+3. Cancelar los trabajos atascados: Configuración > Impresoras > abrir la cola de la impresora > Cancelar todo.
+4. Reiniciar el ordenador y volver a probar.
+Si sigue sin imprimir tras los 4 pasos, o el usuario dice que ya los ha probado: crear ticket, escalar a Nivel 2 e indicar en el resumen qué pasos ha probado.
+
+Atasco físico o tóner vacío (afecte a una persona o a varias):
+- El usuario no debe abrir ni manipular la impresora.
+- Escalar a Nivel 2 como solicitud de consumible o de revisión de la impresora, indicando la impresora y el mensaje que muestra.
