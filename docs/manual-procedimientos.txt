@@ -10,6 +10,7 @@ Pasos:
 5. Si no recibe el SMS en 5 minutos, debe contactar a RRHH para verificar su número registrado (no es un problema de IT).
 
 ## PROBLEMAS DE CONEXIÓN A INTERNET
+Cubre: lo que pasa cuando el ordenador se queda sin internet.
 Procedimiento estándar de la empresa:
 1. Verificar en el panel de estado (status.empresa-cliente.com) si hay una incidencia general reportada.
 2. Si no hay incidencia general, pedir al usuario reiniciar el adaptador de red desde el Panel de Control (NO el router, los routers son gestionados centralmente por IT y no deben reiniciarse manualmente).
@@ -109,6 +110,9 @@ Se necesitan todos estos datos:
 - Quién lo solicita (debe ser el responsable o RRHH)
 Los accesos se retiran el día efectivo de la baja. Si la baja es inmediata o no voluntaria (despido, cese forzado), se marca con prioridad crítica. Si es una baja programada con antelación, prioridad normal, pero los accesos se retiran en la fecha efectiva, ni antes ni después.
 
+Baja inmediata o por despido:
+No espera a tener todos los datos. Se escala a Nivel 2 al momento, con prioridad crítica y con lo que haya, indicando qué datos faltan y que el solicitante está pendiente de verificar (debe ser el responsable o RRHH). En esa respuesta se piden al usuario los datos que falten y, cuando lleguen, se escala de nuevo para completar el aviso anterior. Si el usuario deja claro que no es el responsable ni RRHH, no se tramita.
+
 Cambio de nombre o apellidos:
 Solo lo solicita RRHH. Datos: usuario actual, nombre anterior, nombre nuevo y fecha desde la que aplica. Escalar a Nivel 2 con esos datos. El agente no cambia nada.
 
@@ -122,4 +126,4 @@ Seguridad:
 Nunca se da acceso al correo ni a los archivos de otra persona a petición de un compañero, aunque esa persona ya no esté en la empresa. Debe autorizarlo el responsable, y la ejecución la realiza un técnico.
 
 Qué no hace el agente:
-El agente no tiene acceso al directorio activo y no ejecuta altas ni bajas. Su función es recoger los datos mínimos y dejar el ticket listo para que lo ejecute el técnico de Nivel 2. Toda alta o baja, una vez recogidos los datos mínimos, se escala siempre a Nivel 2 — nunca se resuelve directamente.
+El agente no tiene acceso al directorio activo y no ejecuta altas ni bajas. Su función es recoger los datos mínimos y dejar el ticket listo para que lo ejecute el técnico de Nivel 2. Toda alta o baja, una vez recogidos los datos mínimos, se escala siempre a Nivel 2 — nunca se resuelve directamente. La única que se escala sin tener todos los datos es la baja inmediata o por despido.
