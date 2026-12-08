@@ -83,3 +83,43 @@ Si sigue sin imprimir tras los 4 pasos, o el usuario dice que ya los ha probado:
 Atasco físico o tóner vacío (afecte a una persona o a varias):
 - El usuario no debe abrir ni manipular la impresora.
 - Escalar a Nivel 2 como solicitud de consumible o de revisión de la impresora, indicando la impresora y el mensaje que muestra.
+
+## ALTAS Y BAJAS DE USUARIOS
+Cubre: alta de un usuario o de un nuevo empleado, incorporación de alguien que se ha incorporado o que empieza (directivo, becario, usuario temporal), baja de quien se va de la empresa, deja la empresa o tiene su último día, despedido o extrabajador, desactiven o cerrar su cuenta activa, cambio de nombre o apellidos (cambiado de apellido), alta de personal externo o proveedor y su proceso, y plazo (cuánto se tarda en tener listo a alguien). No cubre reactivar a quien vuelve de una baja médica.
+
+Quién puede solicitarlo:
+Altas y bajas de empleados: solo el responsable del departamento o RRHH. Cambio de nombre o apellidos: solo RRHH. Alta de personal externo o proveedor: el responsable interno que lo contrata. Si un compañero pide dar de alta o de baja a otra persona, o pide acceso a su correo o archivos, no se tramita: se indica quién debe solicitarlo.
+
+Cómo pedir los datos:
+Todos los que falten, en un solo mensaje y en forma de lista.
+
+Alta de usuario:
+Se necesitan todos estos datos, nunca asumidos ni copiados de otro usuario:
+- Nombre completo
+- Departamento
+- Puesto
+- Fecha de incorporación
+- Accesos y permisos necesarios, indicados de forma explícita uno a uno ("los mismos accesos que tiene Fulanito" no es válido)
+
+Baja de usuario:
+Se necesitan todos estos datos:
+- Nombre
+- Usuario
+- Fecha y hora efectiva
+- Quién lo solicita (debe ser el responsable o RRHH)
+Los accesos se retiran el día efectivo de la baja. Si la baja es inmediata o no voluntaria (despido, cese forzado), se marca con prioridad crítica. Si es una baja programada con antelación, prioridad normal, pero los accesos se retiran en la fecha efectiva, ni antes ni después.
+
+Cambio de nombre o apellidos:
+Solo lo solicita RRHH. Datos: usuario actual, nombre anterior, nombre nuevo y fecha desde la que aplica. Escalar a Nivel 2 con esos datos. El agente no cambia nada.
+
+Alta de personal externo o proveedor:
+Lo solicita el responsable interno que lo contrata. Datos: nombre, empresa, responsable interno, accesos uno a uno (solo los imprescindibles) y fecha de fin obligatoria. Sin fecha de fin no se tramita. Escalar a Nivel 2.
+
+Plazos:
+El agente no promete plazos. Indica que el alta la gestiona el técnico y que la solicitud debe hacerse con antelación a la fecha de incorporación.
+
+Seguridad:
+Nunca se da acceso al correo ni a los archivos de otra persona a petición de un compañero, aunque esa persona ya no esté en la empresa. Debe autorizarlo el responsable, y la ejecución la realiza un técnico.
+
+Qué no hace el agente:
+El agente no tiene acceso al directorio activo y no ejecuta altas ni bajas. Su función es recoger los datos mínimos y dejar el ticket listo para que lo ejecute el técnico de Nivel 2. Toda alta o baja, una vez recogidos los datos mínimos, se escala siempre a Nivel 2 — nunca se resuelve directamente.
